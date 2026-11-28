@@ -1,0 +1,59 @@
+@import "tailwindcss";
+
+:root {
+  --vayunexa-primary: #123B32;
+  --vayunexa-secondary: #10B981;
+  --vayunexa-bg: #F7FAF8;
+  --vayunexa-surface: #FFFFFF;
+  --vayunexa-accent: #38BDF8;
+  --vayunexa-warning: #F59E0B;
+  --vayunexa-danger: #EF4444;
+}
+
+body {
+  background-color: var(--vayunexa-bg);
+  color: var(--vayunexa-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+}
+
+/* WCAG 2.4.7 Focus Visible */
+:focus-visible {
+  outline: 2px solid var(--vayunexa-secondary);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+.vayunexa-card {
+  background: var(--vayunexa-surface);
+  border: 1px solid rgba(18, 59, 50, 0.1);
+  box-shadow: 0 1px 3px rgba(18, 59, 50, 0.05), 0 8px 24px -12px rgba(18, 59, 50, 0.08);
+  border-radius: 1.5rem;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in {
+  animation: fadeIn 0.25s ease-out forwards;
+}
+
+.reduced-motion *,
+.reduced-motion *::before,
+.reduced-motion *::after {
+  animation-duration: 0.01ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.01ms !important;
+}
+
+.font-arabic {
+  font-family: 'Noto Sans Arabic', Tahoma, sans-serif;
+}
